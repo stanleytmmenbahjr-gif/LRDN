@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" role="img" aria-labelledby="title desc">
+  <title>Youth for Change</title>
+  <desc>Logo for Youth for Change partner</desc>
+  <rect width="400" height="180" rx="24" fill="#fff" stroke="#1f7d2f" stroke-width="8" />
+  <path d="M48 124 L48 52 L96 52 L96 124 Z M96 52 L142 124 L188 52 L236 124 L236 52" fill="#138a37" />
+  <text x="53" y="146" font-family="Inter, Arial, sans-serif" font-size="22" fill="#1f7d2f" font-weight="700">YOC</text>
+  <text x="248" y="80" font-family="Inter, Arial, sans-serif" font-size="28" fill="#0f4d20" font-weight="800">Youth</text>
+  <text x="248" y="118" font-family="Inter, Arial, sans-serif" font-size="22" fill="#0f4d20" font-weight="600">for Change</text>
+</svg>

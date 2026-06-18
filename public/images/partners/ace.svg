@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 260" role="img" aria-labelledby="title desc">
+  <title>ACE 20 Years Anniversary Logo</title>
+  <desc>20 Years of ACE Est. 2006 logo with Africa outline</desc>
+  <rect width="500" height="260" rx="28" fill="#ffffff" stroke="#1f7d2f" stroke-width="10" />
+  <path d="M80 50c-20 40-24 92-12 132 12 40 38 70 68 92 30 22 60 28 92 28 32 0 68-7 98-28 30-21 52-49 66-87 14-38 16-84 4-124-24-84-112-126-180-96-28 12-44 29-66 57z" fill="none" stroke="#f7c24a" stroke-width="16" stroke-linejoin="round" />
+  <text x="110" y="110" font-family="Inter, Arial, sans-serif" font-size="68" fill="#1f7d2f" font-weight="800">20</text>
+  <text x="110" y="150" font-family="Inter, Arial, sans-serif" font-size="30" fill="#1f7d2f" font-weight="600">YEARS of</text>
+  <text x="210" y="132" font-family="Inter, Arial, sans-serif" font-size="96" fill="#1f7d2f" font-weight="800">ACE</text>
+  <text x="260" y="190" font-family="Inter, Arial, sans-serif" font-size="32" fill="#1f7d2f" font-weight="600">Est. 2006</text>
+</svg>

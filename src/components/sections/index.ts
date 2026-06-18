@@ -1,0 +1,12 @@
+export { Hero } from './Hero';
+export { Statistics } from './Statistics';
+export { About } from './About';
+export { Services } from './Services';
+export { ResearchAreas } from './ResearchAreas';
+export { FeaturedProjects } from './FeaturedProjects';
+export { FeaturedResearch } from './FeaturedResearch';
+export { Publications } from './Publications';
+export { News } from './News';
+export { Partners } from './Partners';
+export { Team } from './Team';
+export { ContactCTA } from './ContactCTA';
